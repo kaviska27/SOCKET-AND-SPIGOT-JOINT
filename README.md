@@ -2,6 +2,10 @@
 ## 1. AIM
 To assemble the given socket and spigot joint components and study their construction and working principle.
 
+NAME : KAVISKA B  
+
+REG NO. : 212224250008
+
 ## 2. APPARATUS REQUIRED
 1. Socket and spigot joint components.
 2. Hammer.
