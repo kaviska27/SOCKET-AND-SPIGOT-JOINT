@@ -43,6 +43,3 @@ Thus, the socket and spigot joint assembly was successfully assembled and its co
 
 <img width="958" height="506" alt="image" src="https://github.com/user-attachments/assets/9cab3f50-0d1f-441c-9fe2-085e800c8806" />
 
-- Cotter
-- Gib
-- Collar
